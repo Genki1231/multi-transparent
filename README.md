@@ -13,14 +13,14 @@ A Unity URP renderer feature that renders transparent objects in multiple layers
 The feature ships as an embedded UPM package:
 
 ```
-Packages/com.genkisasaki.multi-transparent/
+Packages/com.aseaki.multi-transparent/
 ├── package.json
 └── Runtime/
     ├── MultiTransparent.Runtime.asmdef
     └── MultiTransparentFeature.cs
 ```
 
-To use it in another project, copy the `com.genkisasaki.multi-transparent` folder into that project's `Packages/` directory. Unity detects embedded packages automatically; no `manifest.json` edit is needed.
+To use it in another project, copy the `com.aseaki.multi-transparent` folder into that project's `Packages/` directory. Unity detects embedded packages automatically; no `manifest.json` edit is needed.
 
 ## How it works
 
