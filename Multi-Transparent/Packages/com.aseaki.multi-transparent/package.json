@@ -1,0 +1,10 @@
+{
+  "name": "com.aseaki.multi-transparent",
+  "version": "0.1.0",
+  "displayName": "Multi Transparent",
+  "description": "URP renderer feature that renders transparent layers sequentially, letting each layer sample a snapshot of all previously rendered layers (multi-layer refraction/grab-pass style rendering).",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.3"
+  }
+}
